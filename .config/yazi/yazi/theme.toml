@@ -1,0 +1,36 @@
+[manager]
+cwd = { fg = "#2fa4a0", bold = true }
+
+hovered = { bg = "#10151c", fg = "#2fa4a0" }
+preview_hovered = { bg = "#10151c" }
+
+selected = { fg = "#4fc7c2", bold = true }
+
+border = { fg = "#2fa4a0" }
+
+marker_selected = { fg = "#2fa4a0" }
+marker_copied   = { fg = "#e6c384" }
+marker_cut      = { fg = "#d97b93" }
+
+count_copied   = { fg = "#e6c384" }
+count_cut      = { fg = "#d97b93" }
+count_selected = { fg = "#2fa4a0" }
+
+[status]
+separator = "  "
+
+mode_normal = { fg = "#2fa4a0", bold = true }
+mode_select = { fg = "#4fc7c2", bold = true }
+mode_unset  = { fg = "#9aa4b2" }
+
+progress_label  = { fg = "#2fa4a0" }
+progress_normal = { fg = "#2fa4a0" }
+progress_error  = { fg = "#d97b93" }
+
+permissions_t = { fg = "#2fa4a0" }
+permissions_r = { fg = "#4fc7c2" }
+permissions_w = { fg = "#e6c384" }
+permissions_x = { fg = "#d97b93" }
+
+[preview]
+border = { fg = "#2fa4a0" }

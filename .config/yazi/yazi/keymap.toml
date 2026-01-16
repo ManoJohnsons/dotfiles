@@ -1,0 +1,20 @@
+[[manager.prepend_keymap]]
+on  = "<Enter>"
+run = "open"
+desc = "Open file"
+
+[[manager.prepend_keymap]]
+on  = "q"
+run = "quit"
+
+[[manager.prepend_keymap]]
+on  = "h"
+run = "leave"
+
+[[manager.prepend_keymap]]
+on  = "l"
+run = "enter"
+
+[[manager.prepend_keymap]]
+on  = "."
+run = "hidden toggle"
